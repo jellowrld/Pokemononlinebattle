@@ -1,0 +1,13 @@
+{
+  "name": "pokemon-battle-signaling",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "signaling-server.js",
+  "scripts": {
+    "start": "node signaling-server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5"
+  }
+}
